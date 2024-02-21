@@ -17,8 +17,11 @@ Note: 1 sprint is 2 weeks (10 days).
 1. **Sprint Planning**
 - PM explains the sprint goals (30 mins)
 - Everyone creates cards with two important information: "Done" criteria and estimate hours (30 mins)
-  - Part-time (~40 hours)
-  - Full-time (~80 hours)
+  - Each card should not be overly small or big, i.e., around 2 - 10 estimated hours
+  - Guidelines:
+    - Part-time (~40 hours)
+    - Full-time (~80 hours)
+  
 - Look at each card together (1 hour)
 
 2. **Every day before 12 pm, report inside the #daily-report channel inside the Neubee slack channel**
