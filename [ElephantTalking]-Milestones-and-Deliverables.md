@@ -1,8 +1,9 @@
 ## ElephantTalking Milestones 
 
-Note: Milestones may be changed based on circumstances.
+Note: We promise BKI on **4-months*.
 
-Note: Based on **4-months** development cycle.
+Note:  The main deliverable is as follows:
+TBD
 
 Note: 
 - 🗒️ Requirement Analysis
