@@ -1,6 +1,6 @@
 ## ElephantTalking Milestones 
 
-Note: We promise BKI on **4-months*.
+Note: We promise BKI on **4-months**.
 
 Note:  The main deliverable is as follows:
 
