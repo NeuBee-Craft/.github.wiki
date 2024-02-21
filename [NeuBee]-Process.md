@@ -8,7 +8,7 @@
 
 ## Team Performance Metrics
 - Average each person burn down rate per day and per sprint
-    - Number of story point in the “Done” lane / Total story points of that person
+    - Number of actual hours in the “Done” lane / Total estimate hours of that person committed in that sprint
 
 ## Process
 
