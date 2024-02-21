@@ -21,12 +21,12 @@ Note: 1 sprint is 2 weeks (10 days).
   - Full-time (~80 hours)
 - Look at each card together (1 hour)
 
-2. **Every day before 12 pm, report inside the #daily-report channel inside the Neurobee slack channel**
+2. **Every day before 12 pm, report inside the #daily-report channel inside the Neubee slack channel**
 - What you did yesterday
 - What you will do today (if you will not work today, just say so)
 - Any obstacles
 
-4. **Weekly Scrum Meetings**
+4. **2 Weekly Scrum Meetings**
 - Tuesday 11am - 12am (physical)
 - Thursday 10am - 11am (physical)
     - look at the cards together
@@ -36,7 +36,6 @@ Note: 1 sprint is 2 weeks (10 days).
 - Ideally, 80-85% of cards should be in the Done lane
 
 6. **Sprint Retrospective**
-Round robin to each of you
 - _What went well_
 - _What can be improved?_
 
