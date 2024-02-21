@@ -3,7 +3,8 @@
 Note: We promise BKI on **4-months*.
 
 Note:  The main deliverable is as follows:
-TBD
+
+- TBD
 
 Note: 
 - 🗒️ Requirement Analysis
